@@ -1,0 +1,10 @@
+node_modules/
+dist/
+qa/
+backend/.venv/
+backend/*.egg-info/
+backend/.pytest_cache/
+backend/**/__pycache__/
+backend/*.db
+backend/.env
+.env
